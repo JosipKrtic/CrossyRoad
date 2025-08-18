@@ -26,6 +26,6 @@
 
 <h2>🖼️ Screenshot</h2>
 <p align="center">
-  <img alt="Crossy Road Clone" width="700" src="Snimka zaslona (4).png"><br>
+  <img alt="Crossy Road Clone" width="700" src="CrossyRoad.png"><br>
   <i>Gameplay preview</i>
 </p>
